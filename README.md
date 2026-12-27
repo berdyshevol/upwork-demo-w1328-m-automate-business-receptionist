@@ -1,5 +1,10 @@
 # AI Voice Receptionist — Front Desk Demo
 
+## Live demo
+
+https://upwork-demo-w1328-m-automate-business-receptionist.vercel.app
+
+
 A browser-based voice receptionist for a sample hair studio (Maple & Main Hair Studio). It demonstrates:
 
 - **Spoken conversation in the browser** — Start/End call, Web Speech recognition with barge-in (talking or typing stops the reply), speech-synthesis replies with a mute toggle, and a typed input that gives exactly the same result.
